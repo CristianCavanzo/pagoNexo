@@ -1,0 +1,6 @@
+.env
+*.dump
+*.sql.bak
+node_modules/
+.DS_Store
+*.log
